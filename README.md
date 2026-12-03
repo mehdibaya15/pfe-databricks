@@ -37,3 +37,4 @@ aux corrections.
 - **Entrepôt de données.** J’ai compris le rôle de l’entrepôt dans la
   centralisation des données et la mise à disposition de tables cohérentes
   pour les usages d’analyse et de reporting.
+  [Voir la présentation du PFE (PDF)](./presentation-pfe.pdf)
